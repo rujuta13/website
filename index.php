@@ -7,14 +7,14 @@ $projects = $pdo->query('SELECT * FROM projects ORDER BY sort_order ASC, id ASC'
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rujuta Budke — Web Developer</title>
+  <title>Rujuta Budke — Student</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <header>
     <h1>Rujuta Budke</h1>
-    <p>Web Developer · Raleigh, NC</p>
+    <p>Student · Raleigh, NC</p>
   </header>
 
   <nav>
@@ -27,7 +27,7 @@ $projects = $pdo->query('SELECT * FROM projects ORDER BY sort_order ASC, id ASC'
 
   <section id="about">
     <h2>About</h2>
-    <p>Computer Science graduate student at NC State with a background in software engineering, databases, and full-stack development. I build web applications from the ground up — clean HTML/CSS frontends, PHP backends, and database-driven features — with experience across shared hosting environments and cloud platforms.</p>
+    <p>Computer Science graduate student at NC State, with hands-on experience in software engineering, databases, and data-driven applications. I've worked across the stack in academic and internship settings, and I'm eager to grow my web development skills in a professional environment.</p>
   </section>
 
   <hr />
